@@ -1,0 +1,6 @@
+tensorflow
+pytorch
+scikit-learn
+pandas
+flask
+django
