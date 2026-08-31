@@ -1,0 +1,6 @@
+export { default as Dashboard } from './Dashboard'
+export { default as Patients } from './Patients'
+export { default as PatientDetail } from './PatientDetail'
+export { default as Diagnosis } from './Diagnosis'
+export { default as Login } from './Login'
+export { default as Register } from './Register'
